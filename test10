@@ -1,0 +1,23 @@
+public class TestExtendedIf {
+    public int score;
+    public string grade;
+
+    public void calculateGrade() {
+        // Initialize score
+        score = 85;
+
+        // Determine grade
+        if (score > 90 && score < 100) {
+            grade = "A";
+        } else if (score > 80 && score == 90 || score == 85) {
+            grade = "B";
+        } else if (score > 70 && score != 75) {
+            grade = "C";
+        } else {
+            grade = "F";
+        }
+
+        // Print the grade
+        out_print(grade);
+    }
+}

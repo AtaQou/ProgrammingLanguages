@@ -1,0 +1,20 @@
+public class TestClass {
+    public void testMethod() {
+        int i = 0;
+        
+        // Comparison example: do-while with comparison (i < 10)
+        do {
+            i = i + 1;
+        } while (i < 10); // Comparison condition
+
+        boolean condition = true;
+        do {
+            i = i + 2;
+        } while (condition == true && i < 10); // Logical condition
+
+        // Another comparison example: do-while with (i == 5)
+        do {
+            i = i + 1;
+        } while (i == 5); // Comparison condition
+    }
+}

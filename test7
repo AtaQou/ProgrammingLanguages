@@ -1,0 +1,25 @@
+public class MyClass {
+    // Member variables
+    public int number;
+    public string name;
+
+    // Method that creates an object and performs assignments
+    public void myMethod() {
+        MyClass obj1 = new MyClass(); // Object creation in method
+        number = 10;   // Variable assignment
+        name = "Hello";  // Variable assignment
+    }
+
+    // Another method with object creation
+    public void anotherMethod() {
+        MyClass obj2 = new MyClass();  // Object creation
+        // Assigning new values
+        number = 20;
+        name = "World";
+    }
+
+    // Main method to test the class functionality
+    public void main(string n) {
+        MyClass obj = new MyClass();  // Object creation in main
+    }
+}

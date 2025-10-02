@@ -1,0 +1,24 @@
+public class TestSwitch {
+    public int score;
+    public string grade;
+
+    public void calculateGrade() {
+        score = 85;
+
+        switch (score) {
+            case 90:
+                grade = "A";
+                break;
+            case 85:
+                grade = "B";
+                break;
+            case 80:
+                grade = "C";
+                break;
+            default:
+                grade = "F";
+        }
+
+        out_print(grade);
+    }
+}

@@ -1,0 +1,21 @@
+// Test case for a simple class with variables and methods
+public class TestClass {
+    char a= 'a' ,me , c='c';
+    double b= 3.14d;
+    a= 'b';
+    b= 5.15d;
+    TestClass test = new Testclass();
+    double y;
+    public void myMethod() {
+        int z = 5;
+        x = z + 10;
+    }
+    test.myMethod();
+    public class InnerClass {
+        public int a=5;
+    private void anotherMethod() {
+    }
+    }
+    public int x=10;
+    x=1;
+}

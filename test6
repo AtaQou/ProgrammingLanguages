@@ -1,0 +1,13 @@
+public class MyClass {
+    int a;
+    int b;
+    public void printHelloWorld() {
+        int x = 5;
+        string message = "Hello, World!";
+        out_print("Test");
+        out_print(message);
+        out_print(x);
+        out_print("Message: ", message);
+        out_print("Value: ", x);
+    }
+}
